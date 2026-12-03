@@ -270,6 +270,27 @@ en: &DEFAULT_EN
 
           github: https://github.com/kmu-jungsy
 
+      - name: "Recruiting"
+
+        id: "Recruiting"
+
+        title: ""
+
+        category: "Undergraduate"
+
+        image:
+
+        hover_image:   # 이스터에그 이미지
+
+        interests: ""
+
+        email: ""
+
+        social:
+
+          github:
+
+
       - name: "Jongyun Shin"
 
         id: "Jongyun-Shin"
