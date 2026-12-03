@@ -126,32 +126,6 @@ en: &DEFAULT_EN
 
       #     scholar: https://scholar.google.com/
 
-      - name: "Sangho An"
-
-        id: "Sangho-An"
-
-        title: ""
-
-        category: "Master"
-
-        image: assets/img/team/ash.jpeg
-
-        hover_image: assets/img/team/ash.jpeg  # 이스터에그 이미지
-
-        interests: "Model Pruning, Quantization, PEFT"
-
-        email: "do753951@kookmin.ac.kr"
-
-        social:
-
-          scholar: https://scholar.google.com/citations?user=hc7Bw0UAAAAJ&hl=ko
-
-          github: https://github.com/ahnho
-
-          #linkedin: https://linkedin.com/
-
-          cv: assets/cv/sangho_CV.pdf
-
       - name: "Hyunjoon Cho"
 
         id: "Hyunjoon-Cho"
@@ -222,7 +196,7 @@ en: &DEFAULT_EN
 
         title: ""
 
-        category: "Undergraduate"
+        category: "Master"
 
         image: assets/img/team/sol.png
 
@@ -242,7 +216,7 @@ en: &DEFAULT_EN
 
         title: ""
 
-        category: "Undergraduate"
+        category: "Master"
 
         image: assets/img/team/we.jpeg
 
@@ -262,7 +236,7 @@ en: &DEFAULT_EN
 
         title: ""
 
-        category: "Undergraduate"
+        category: "Master"
 
         image: assets/img/team/jw.png
 
@@ -282,7 +256,7 @@ en: &DEFAULT_EN
 
         title: ""
 
-        category: "Undergraduate"
+        category: "Master"
 
         image: assets/img/team/jsy.png
 
@@ -322,6 +296,8 @@ en: &DEFAULT_EN
 
         id: "Jinwoo-Kim"
 
+        company: "ENERZAi"
+
         title: ""
 
         category: "Graduated"
@@ -337,6 +313,36 @@ en: &DEFAULT_EN
           #linkedin: https://linkedin.com/
 
           scholar: https://scholar.google.com/
+
+
+      - name: "Sangho An"
+
+        id: "Sangho-An"
+
+        company: "a2sys"
+
+        title: ""
+
+        category: "Graduated"
+
+
+        image: assets/img/team/ash.jpeg
+
+        hover_image: assets/img/team/ash.jpeg  # 이스터에그 이미지
+
+        interests: "Model Pruning, Quantization, PEFT"
+
+        email: "do753951@kookmin.ac.kr"
+
+        social:
+
+          scholar: https://scholar.google.com/citations?user=hc7Bw0UAAAAJ&hl=ko
+
+          github: https://github.com/ahnho
+
+          #linkedin: https://linkedin.com/
+
+          cv: assets/cv/sangho_CV.pdf
 
   about:
 
