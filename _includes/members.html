@@ -173,15 +173,17 @@
     <!-- Graduated Category -->
     <div class="row mt-5">
       <div class="col-lg-12">
-        <h3 class="category-heading">Graduated Members</h3>
+        <h3 class="category-heading">Alumni</h3>
       </div>
     </div>
     <div class="row">
       {% for person in site.data.sitetext[site.locale].members.people %}
-        {% if person.category == "Graduated" %}
+        {% if person.category == "Alumni" %}
         <div class="col-md-3 col-sm-4 col-6 mb-3">
           <div class="graduated-card">
-            <h5 class="graduated-name">{{ person.name }}</h5>
+            <h5 class="graduated-name">
+             {{ person.name }}{% if person.degree %} ({{ person.degree }}){% endif %}
+            </h5>
             <p class="graduated-company">{{ person.company | default: "Kookmin Univ" }}</p>
           </div>
         </div>

@@ -210,25 +210,25 @@ en: &DEFAULT_EN
 
           github: https://github.com/ssoree912
 
-      - name: "Czorapinska Weronika"
+      # - name: "Czorapinska Weronika"
 
-        id: "Choripinska Veronica"
+      #   id: "Choripinska Veronica"
 
-        title: ""
+      #   title: ""
 
-        category: "Master"
+      #   category: "Master"
 
-        image: assets/img/team/we.jpeg
+      #   image: assets/img/team/we.jpeg
 
-        hover_image: assets/img/team/we.jpeg  # 이스터에그 이미지
+      #   hover_image: assets/img/team/we.jpeg  # 이스터에그 이미지
 
-        interests: "Autonomous Driving, Quantization"
+      #   interests: "Autonomous Driving, Quantization"
 
-        email: "czorapinska@kookmin.ac.kr"
+      #   email: "czorapinska@kookmin.ac.kr"
 
-        social:
+      #   social:
 
-          github: https://github.com/seennothing
+      #     github: https://github.com/seennothing
 
       - name: "Jiwoong Yang"
 
@@ -296,10 +296,10 @@ en: &DEFAULT_EN
         id: "Jongyun-Shin"
 
         company: "HYUNDAI MOBIS"
-
+        degree: "M.S."
         title: ""
 
-        category: "Graduated"
+        category: "Alumni"
 
         image: assets/img/team/500x500.jpg
 
@@ -318,10 +318,10 @@ en: &DEFAULT_EN
         id: "Jinwoo-Kim"
 
         company: "ENERZAi"
-
+        degree: "M.S."
         title: ""
 
-        category: "Graduated"
+        category: "Alumni"
 
         image: assets/img/team/500x500.jpg
 
@@ -344,9 +344,9 @@ en: &DEFAULT_EN
 
         title: ""
 
-        category: "Graduated"
+        category: "Alumni"
 
-
+        degree: "M.S."
         image: assets/img/team/ash.jpeg
 
         hover_image: assets/img/team/ash.jpeg  # 이스터에그 이미지
@@ -364,6 +364,33 @@ en: &DEFAULT_EN
           #linkedin: https://linkedin.com/
 
           cv: assets/cv/sangho_CV.pdf
+
+
+
+      - name: "Czorapinska Weronika"
+
+        id: "Choripinska Veronica"
+
+        company: "Hyundai Motor Company"
+
+        title: ""
+
+        degree: "B.S."
+        category: "Alumni"
+
+        image: assets/img/team/500x500.jpg
+
+        hover_image: assets/img/team/500x500-fun.jpg  # 이스터에그 이미지
+
+        interests: "Machine Learning, Model Compression"
+
+        social:
+
+          #linkedin: https://linkedin.com/
+
+          scholar: https://scholar.google.com/
+
+
 
   about:
 
@@ -441,7 +468,7 @@ en: &DEFAULT_EN
 
         authors: "Hea Eun Lee, Jangho Kim"
 
-        venue: "The IEEE International Conference on Data Mining (ICDM 2026) (BK21+ 사업 선정 우수학술대회)"
+        venue: "The IEEE International Conference on Data Mining (ICDM 2026) (Long Talk) (BK21+ 사업 선정 우수학술대회)"
 
         link: ""
 
