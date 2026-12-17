@@ -414,6 +414,26 @@ en: &DEFAULT_EN
 
     conferences:
 
+      - title: "Self-Reflecting Video Diffusion with Boosted Motion Dynamics"
+
+        authors: "Taeseong Jeong, Soobin Um^, Jangho Kim^"
+
+        venue: "International Conference on Learning Representations (ICLR 2027) (BK21+ 사업 선정 우수학술대회)"
+
+        link: ""
+
+        year: 2027
+
+      - title: "Restoring Minority Generation in Low-Bit Diffusion Models with a Plug-in Repair"
+
+        authors: "Jinwoo Chung, Soobin Um^, Jangho Kim^"
+
+        venue: "International Conference on Learning Representations (ICLR 2027) (BK21+ 사업 선정 우수학술대회)"
+
+        link: ""
+
+        year: 2027
+
       - title: "Q-ViK: Question-Guided Visual KV Cache Eviction for Large Vision-Language Models"
 
         authors: "Solhee Hwang, Jangho Kim"
